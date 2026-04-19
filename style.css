@@ -1,0 +1,243 @@
+:root {
+    --purple: #5C2D91;
+    --purple-light: #7a4bc9;
+    --dark: #0d0d0d;
+    --bg2: #1a1a2e;
+}
+
+/* ================= BODY ================= */
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, var(--dark), var(--bg2));
+    color: white;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    background: rgba(0,0,0,0.6) !important;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+/* ================= HERO ================= */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)),
+    url("https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    font-size: 52px;
+    font-weight: bold;
+}
+
+.hero p {
+    color: #ccc;
+    font-size: 18px;
+}
+
+/* ================= TEXT ================= */
+.text-purple {
+    color: var(--purple);
+}
+
+/* ================= BUTTON ================= */
+.btn-purple {
+    background: linear-gradient(45deg, var(--purple), var(--purple-light));
+    border: none;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    transition: 0.3s ease;
+    font-weight: 500;
+}
+
+.btn-purple:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(92,45,145,0.6);
+}
+
+/* ================= CARDS ================= */
+.card {
+    background: rgba(20, 20, 20, 0.92);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 25px;
+    transition: 0.3s ease;
+    color: white;
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(92,45,145,0.4);
+}
+
+.card p {
+    color: #ccc;
+    font-size: 14px;
+}
+
+/* ================= ICONS ================= */
+.bi {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/* ================= FAQ ================= */
+.accordion-item {
+    background: #111;
+    border: none;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.accordion-button {
+    background: #111;
+    color: white;
+    font-weight: 500;
+}
+
+.accordion-button:not(.collapsed) {
+    background: linear-gradient(45deg, var(--purple), var(--purple-light));
+    color: white;
+}
+
+.accordion-body {
+    background: #0d0d0d;
+    color: #ccc;
+}
+
+/* ================= REVIEWS ================= */
+.review-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.review-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(92,45,145,0.4);
+}
+
+/* avatar (initial letter) */
+.avatar {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(45deg, var(--purple), var(--purple-light));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    font-weight: bold;
+    font-size: 22px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+/* ================= FORMS ================= */
+.form-control {
+    background: rgba(255,255,255,0.05);
+    border: none;
+    color: white;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.form-control::placeholder {
+    color: #aaa;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 10px var(--purple);
+    background: rgba(255,255,255,0.08);
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background: black;
+    color: #888;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
+
+/* ================= SMOOTH SCROLL ================= */
+html {
+    scroll-behavior: smooth;
+}
+/* NAVBAR PRO STYLE */
+.navbar {
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    transition: 0.3s;
+}
+
+/* links */
+.nav-link {
+    color: #ccc !important;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #5C2D91 !important;
+}
+
+/* active link */
+.nav-link.active {
+    color: #5C2D91 !important;
+}
+
+/* brand */
+.navbar-brand {
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+/* mobile button */
+.navbar-toggler {
+    border: none;
+}
+
+/* CTA button inside navbar */
+.navbar .btn-purple {
+    padding: 6px 15px;
+    border-radius: 20px;
+}
+.list-unstyled li {
+    padding: 5px 0;
+    color: #ddd;
+    font-size: 15px;
+}
+
+.border-purple {
+    border: 2px solid #5C2D91 !important;
+    box-shadow: 0 0 25px rgba(92,45,145,0.3);
+}
